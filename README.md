@@ -1,4 +1,4 @@
-👋 Hey! I'm Mark.
+## 👋 Hey! I'm Mark.
 
 I'm a Python Backend Developer and a modern-day nomad 🌍. Over the past three years, I've
 called ten different countries home—coding, exploring, and constantly learning along
@@ -33,7 +33,7 @@ the way.
 
   **Stack:** Python, FastAPI, PostgreSQL + PostGis, Redis, Celery, RabbitMQ, Grafana, Docker, K8S, AWS.
 
-
+---
 - **Xpresso ☕️**: Coffee Takeaway App with IIKO integration,
   curbside pickup, order management, and analytics dashboard.
 
@@ -49,7 +49,7 @@ the way.
 
   **Stack:** Python, FastAPI, PostgreSQL + PostGis, Redis, Firebase, Celery, Grafana, Docker, DigitalOcean.
 
-
+---
 - **Language Learning Bot 🤖**: Telegram bot with spaced repetition system for English
   learning.
 
@@ -64,7 +64,7 @@ the way.
 
   **Stack:** Python, Aiogram v3, PostgreSQL, Redis, Docker, DigitalOcean.
 
-
+---
 - **Productivity & Team Tools 💼:** Apps that improve team communication and clarity, like Role Expectation Mapping (REM), to optimize workflows.
 
   **Key Features:**
