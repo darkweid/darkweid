@@ -145,7 +145,8 @@ Diagrams live as code and rebuild with one command.
 
 </details>
 
-## Tech stack
+<details>
+<summary><b>Tech stack</b></summary>
 
 | Area | What I run in production |
 |---|---|
@@ -159,6 +160,8 @@ Diagrams live as code and rebuild with one command.
 | **Security** | SBOM (CycloneDX), Trivy, pip-audit, Bandit, gitleaks, HashiCorp Vault, Infisical, OAuth 2.0/OIDC, Argon2, ClamAV |
 | **Quality** | pytest with xdist on real databases, strict mypy, ruff, contract tests, Coveralls |
 | **AI** | LLM features via OpenRouter, OpenAI and Anthropic; speech-to-text, text-to-speech, voice bots on Asterisk; MCP servers |
+
+</details>
 
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
